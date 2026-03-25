@@ -30,11 +30,15 @@ Este repositório contém a automação de testes end-to-end desenvolvida com Cy
 
 ---
 
-## Como executar o projeto
-
-### Instalar dependências:
+## Instalar dependências:
 ```bash
 npm install
+```
+---
+
+## Como executar o projeto:
+```bash
+npx cypress open
 ```
 ---
 
@@ -50,3 +54,9 @@ npm install
 ## Objetivo
 
 Demonstrar conhecimentos em automação de testes, organização de código e boas práticas de QA, simulando cenários reais de validação de aplicações web.
+
+---
+
+## Autor
+
+Projeto desenvolvido por Éder Rocha.
