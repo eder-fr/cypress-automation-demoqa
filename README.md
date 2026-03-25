@@ -35,7 +35,7 @@ Este repositório contém a automação de testes end-to-end desenvolvida com Cy
 ### Instalar dependências:
 ```bash
 npm install
-
+```
 ---
 
 ## Decisões técnicas
